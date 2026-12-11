@@ -1,0 +1,30 @@
+abstract final class LocaleKeys {
+  static const String appTitle = 'appTitle';
+  static const String noticesTitle = 'noticesTitle';
+  static const String markAllRead = 'markAllRead';
+  static const String filterAll = 'filterAll';
+  static const String filterUnread = 'filterUnread';
+  static const String categoryExams = 'categoryExams';
+  static const String categoryClasses = 'categoryClasses';
+  static const String categoryGeneral = 'categoryGeneral';
+  static const String badgeNew = 'badgeNew';
+  static const String emptyTitle = 'emptyTitle';
+  static const String emptySubtitle = 'emptySubtitle';
+  static const String emptyUnreadTitle = 'emptyUnreadTitle';
+  static const String emptyUnreadSubtitle = 'emptyUnreadSubtitle';
+  static const String emptyCategoryTitle = 'emptyCategoryTitle';
+  static const String emptyCategorySubtitle = 'emptyCategorySubtitle';
+  static const String errorTitle = 'errorTitle';
+  static const String errorSubtitle = 'errorSubtitle';
+  static const String retry = 'retry';
+  static const String retryUpper = 'retryUpper';
+  static const String saveFailedMessage = 'saveFailedMessage';
+  static const String markAllFailedMessage = 'markAllFailedMessage';
+  static const String debugFailNextLoad = 'debugFailNextLoad';
+  static const String debugFailNextSave = 'debugFailNextSave';
+  static const String languageSwitch = 'languageSwitch';
+  static const String themeSwitchToDark = 'themeSwitchToDark';
+  static const String themeSwitchToLight = 'themeSwitchToLight';
+  static const String semanticsUnreadNotice = 'semanticsUnreadNotice';
+  static const String semanticsReadNotice = 'semanticsReadNotice';
+}
